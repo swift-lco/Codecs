@@ -6,8 +6,8 @@ import CodecsLAME
 import TestFlows
 
 extension CodecsFlowSuite {
-    static var lameFlow: TestFlow {
-        TestFlow("audio-codec", tags: ["audio", "codec", "mp3"]) {
+    static var lameFlow: Test {
+        Test("audio-codec", tags: ["audio", "codec", "mp3"]) {
             Step("WAV mono and stereo transcode to verified MP3 without deleting originals") {
                 for channels in [1, 2] {
                     let workspace = try CodecsTestWorkspace("mp3-\(channels)")

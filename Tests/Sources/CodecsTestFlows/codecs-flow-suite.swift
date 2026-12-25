@@ -1,10 +1,9 @@
 import TestFlows
 
-enum CodecsFlowSuite: TestFlowRegistry {
-    static let title = "Codecs"
-    static let flows: [TestFlow] = [
+enum CodecsFlowSuite {
+    static let suite = TestSuite("codecs", title: "Codecs", tests: [
         lameFlow,
         syntheticRoundtripFlow,
         cbr320Flow,
-    ]
+    ])
 }

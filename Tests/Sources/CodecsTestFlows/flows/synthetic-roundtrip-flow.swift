@@ -6,8 +6,8 @@ import CodecsLAME
 import TestFlows
 
 extension CodecsFlowSuite {
-    static var syntheticRoundtripFlow: TestFlow {
-        TestFlow("synthetic-audio-roundtrip", tags: ["audio", "wav", "pcm", "mp3", "roundtrip"]) {
+    static var syntheticRoundtripFlow: Test {
+        Test("synthetic-audio-roundtrip", tags: ["audio", "wav", "pcm", "mp3", "roundtrip"]) {
             Step("PCM16, PCM24 and Float32 WAV transcode across supported sample rates") {
                 let cases: [(rate: Int, frequencies: [Double])] = [
                     (32_000, [440]),

@@ -5,8 +5,8 @@ import CodecsLAME
 import TestFlows
 
 extension CodecsFlowSuite {
-    static var cbr320Flow: TestFlow {
-        TestFlow("cbr-320-mp3", tags: ["audio", "mp3", "cbr", "bitrate"]) {
+    static var cbr320Flow: Test {
+        Test("cbr-320-mp3", tags: ["audio", "mp3", "cbr", "bitrate"]) {
             Step("320 kbps CBR preserves stereo and mono and emits 320 kbps MPEG frames") {
                 for channels in [1, 2] {
                     let workspace = try CodecsTestWorkspace("cbr320-\(channels)")
